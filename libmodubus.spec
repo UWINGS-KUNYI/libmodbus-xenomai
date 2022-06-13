@@ -1,6 +1,6 @@
 Name: libmodbus-xeno
 Version: 3.1.6
-Release: 1%{?dist}
+Release: 2
 Summary: A Modbus library
 Group: Applications/System
 License: LGPLv2+
@@ -77,8 +77,11 @@ rm libmodbus.so
 %{_mandir}/man3/*.3.*
 
 %changelog
-* Mon Feb 21 2022 yuanhang Zhang <zhangyuanhang@kylinos.cn>-3.1.6
--Porting of libmodbus for compiling on xenomai 3 real time kernel.
+* Mon Jun 13 2022 Wen Zhiwei <wenzhiwei@kylinos.cn> - 3.1.6-2
+- delete %{?dist}
+
+* Mon Feb 21 2022 yuanhang Zhang <zhangyuanhang@kylinos.cn> - 3.1.6-1
+- Porting of libmodbus for compiling on xenomai 3 real time kernel.
 
 * Tue Nov 12 2019 Eric Sandeen <sandeen@sandeen.net> - 3.0.8-1
 - New upstream release
